@@ -106,6 +106,17 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .enl { font-weight: 700; color: var(--or-d); border-bottom: 2px solid currentColor; padding-bottom: 2px; transition: color .2s, gap .2s; }
 .enl:hover { color: var(--rj); }
 
+/* Redes sociales (TikTok / Facebook) visibles en el hero y en el menú móvil */
+.redes { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-bottom: 1.6rem; }
+.redes__t { width: 100%; font: 700 .85rem/1.2 var(--f-b); color: var(--tx); }
+.redes a { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; padding: .45rem 1.15rem .45rem .85rem; border-radius: 999px; background: var(--ink); color: var(--cr); font: 700 .95rem/1 var(--f-b); box-shadow: 0 12px 26px -14px rgba(21, 16, 13, .8); transition: background .25s, color .25s, transform .25s ease; }
+.redes a:hover { background: var(--or); color: var(--ink); transform: translateY(-2px); }
+.redes svg { width: 20px; height: 20px; flex: none; }
+.redes--m { margin-bottom: 0; }
+.redes--m .redes__t { color: rgba(244, 236, 221, .7); }
+.redes--m a { background: rgba(244, 236, 221, .1); border: 1px solid rgba(244, 236, 221, .28); box-shadow: none; }
+.redes--m a:hover { background: var(--or); border-color: var(--or); }
+
 .pulso-v { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--wa); box-shadow: 0 0 0 0 rgba(37, 211, 102, .6); animation: pv 2s infinite; }
 .pulso-v.off { background: #9a8d84; animation: none; }
 
@@ -599,7 +610,7 @@ html.cur #cur-r.mini { width: 54px; height: 54px; margin: -27px 0 0 -27px; backg
   .zona__g { grid-template-columns: 1fr 1fr; }
   .form { padding: 2rem; }
   .cc { flex-basis: 46vw; }
-  .carlos__ctas { flex-direction: row; align-items: center; gap: 1.6rem; }
+  .carlos__ctas { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
   .cc { max-width: 380px; }
 }
 
